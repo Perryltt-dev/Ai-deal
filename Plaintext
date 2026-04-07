@@ -1,0 +1,8 @@
+b2b-intel-engine/
+├── .github/workflows/run_extraction.yml  # Automation
+├── src/
+│   ├── main.py       # Entry point
+│   ├── scraper.py    # Logic for web/API calls
+│   └── validator.py  # Email pattern & JSON logic
+├── requirements.txt
+└── .env              # API Keys (do not commit to GitHub)
